@@ -1,0 +1,341 @@
+{
+  "project": {
+    "title": "青花瓷（元）特种邮票首日实寄全流程存证",
+    "subtitle": "2026年9月27日 深圳南山·蛇口首日实寄封制作与交寄全周期档案",
+    "date": "2026-09-27",
+    "location": {
+      "issue_location": "广东省深圳市南山区蛇口集邮门市",
+      "post_office": "中国邮政蛇口邮政支局",
+      "destination": "广东省深圳市南山区南油路2336号"
+    },
+    "description": "本项目完整记录2026年9月27日《青花瓷》特种邮票发行首日，在深圳南山蛇口原地邮局购买新邮、制作首日实寄封、称重交寄、邮路流转至妥收的全流程。所有原始素材均计算SHA256哈希值并生成OpenTimestamps（OTS）时间戳证明，打包上传至IPFS分布式存储网络，并在GitHub开源发布，实现永久可验证、不可篡改的邮政史数字档案。",
+    "creator": "STP",
+    "license": "CC BY 4.0",
+    "schema_version": "1.0"
+  },
+  "stamps": {
+    "name": "青花瓷（元）",
+    "issue_date": "2026-09-27",
+    "issuer": "中国邮政",
+    "set": [
+      {
+        "denomination": "1.20元",
+        "description": "元青花缠枝牡丹纹罐"
+      },
+      {
+        "denomination": "1.20元",
+        "description": "元青花釉里红开光贴花盖罐"
+      },
+      {
+        "denomination": "1.20元",
+        "description": "元青花鬼谷子下山图罐"
+      }
+    ],
+    "miniature_sheet": {
+      "face_value": "6元",
+      "quantity": "320万枚"
+    }
+  },
+  "covers": [
+    {
+      "id": "STP-20260927-001",
+      "type": "首日实寄封",
+      "envelope": "白色信封",
+      "stamps_used": ["1.20元 x 3，0.10元 x 2"],
+      "postage_total": "3.80元",
+      "mail_type": "同城挂号",
+      "origin_postmark": "蛇口邮政支局 2026-09-27",
+      "destination_postmark": "广东深圳-深大（投递）2",
+      "tracking_number": "XA08078243144",
+      "ots_file": "ots/STP001.ots",
+      "notes": "曲乐和鸣印章"
+    },
+    {
+      "id": "STP-20260927-002",
+      "type": "首日实寄封",
+      "envelope": "牛皮纸信封",
+      "stamps_used": ["0.80元 x 2，1.20元 x 3，0.2元 x 1"],
+      "postage_total": "5.40元",
+      "mail_type": "同城挂号",
+      "origin_postmark": "蛇口邮政支局 2026-09-27",
+      "destination_postmark": "广东深圳-深大（投递）2",
+      "tracking_number": "XA08078240544",
+      "ots_file": "ots/STP002.ots",
+      "notes": "合江楼图案封，曲乐和鸣印章"
+    },
+    {
+      "id": "STP-20260927-003",
+      "type": "首日实寄封",
+      "envelope": "白色信封",
+      "stamps_used": ["0.80元 x 1，1.50元 x 2"],
+      "postage_total": "3.80元",
+      "mail_type": "同城挂号",
+      "origin_postmark": "蛇口邮政支局 2026-09-27",
+      "destination_postmark": "广东深圳-深大（投递）2",
+      "tracking_number": "XA08078241144",
+      "ots_file": "ots/STP003.ots",
+      "notes": "曲乐和鸣印章"
+    },
+    {
+      "id": "STP-20260927-004",
+      "type": "首日实寄封",
+      "envelope": "白色信封",
+      "stamps_used": ["0.80元 x 1，1.50元 x 2"],
+      "postage_total": "3.80元",
+      "mail_type": "同城挂号",
+      "origin_postmark": "蛇口邮政支局 2026-09-27",
+      "destination_postmark": "广东深圳-深大（投递）2",
+      "tracking_number": "XA08078242844",
+      "ots_file": "ots/STP004.ots",
+      "notes": "曲乐和鸣印章"
+    },
+    {
+      "id": "STP-20260927-005",
+      "type": "首日实寄封（官方首日封）",
+      "envelope": "中国邮政青花瓷官方首日封",
+      "stamps_used": ["0.80元 x 1，6.00元 x 1"],
+      "postage_total": "6.80元",
+      "mail_type": "挂号信函",
+      "origin_postmark": "广东深圳蛇口 2026-09-27",
+      "destination_postmark": "广东深圳-深大（投递）2",
+      "tracking_number": "XA08078244544",
+      "ots_file": "ots/STP005.ots",
+      "notes": "深圳市南山区蛇口局寄南头局，挂号收执单已存档"
+    }
+  ],
+  "timeline": [
+    {
+      "time": "08:39",
+      "event": "抵达蛇口集邮门市，购买《青花瓷》新邮",
+      "evidence": ["photos/新邮购买现场.jpg"],
+      "ots": "ots/新邮购买现场.ots"
+    },
+    {
+      "time": "09:13",
+      "event": "蛇口邮局发售现场记录",
+      "evidence": ["photos/蛇口邮局发售现场.jpg"],
+      "ots": "ots/蛇口邮局发售现场.ots"
+    },
+    {
+      "time": "09:25",
+      "event": "STP001-004 首日封制作（贴票、书写地址、盖戳）",
+      "evidence": [
+        "photos/STP001制作.jpg",
+        "photos/STP002制作.jpg",
+        "photos/STP003制作.jpg",
+        "photos/STP004制作.jpg"
+      ],
+      "ots": [
+        "ots/STP001制作.ots",
+        "ots/STP002制作.ots",
+        "ots/STP003制作.ots",
+        "ots/STP004制作.ots"
+      ]
+    },
+    {
+      "time": "09:57",
+      "event": "STP001-004 称重记录",
+      "evidence": ["photos/STP001称重.jpg", "photos/STP002称重.jpg", "photos/STP003称重.jpg", "photos/STP004称重.jpg"],
+      "ots": [
+        "ots/STP001称重.ots",
+        "ots/STP002称重.ots",
+        "ots/STP003称重.ots",
+        "ots/STP004称重.ots"
+      ]
+    },
+    {
+      "time": "10:19",
+      "event": "STP005 官方首日封制作完成",
+      "evidence": ["photos/STP005制作.jpg"],
+      "ots": "ots/STP005制作.ots"
+    },
+    {
+      "time": "10:19",
+      "event": "STP005 称重",
+      "evidence": ["photos/STP005称重.jpg"],
+      "ots": "ots/STP005称重.ots"
+    },
+    {
+      "time": "10:20",
+      "event": "5封挂号信函交寄蛇口邮政支局",
+      "evidence": ["photos/交寄现场.jpg", "photos/挂号收据.jpg"],
+      "ots": ["ots/交寄现场.ots", "ots/挂号收据.ots"]
+    },
+    {
+      "time": "09:59",
+      "event": "部分实寄封成品合影",
+      "evidence": ["photos/成品合影.jpg"],
+      "ots": "ots/成品合影.ots"
+    },
+    {
+      "time": "08:43",
+      "event": "深圳天气录屏（环境上下文）",
+      "evidence": ["videos/深圳天气录屏.mp4"],
+      "ots": "ots/深圳天气录屏.ots"
+    },
+    {
+      "time": "2026-09-28，10:21",
+      "event": "5封挂号信妥收，补充落地戳与邮路信息",
+      "evidence": ["photos/落地戳.jpg", "photos/邮路轨迹.jpg"],
+      "ots": "ots/XA08...0544邮路截图_28-9-2026_121958_dey.11185.cn.jpeg.ots"
+    }
+  ],
+  "files": [
+    {
+      "path": "photos/新邮购买现场.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1918KB",
+      "sha256": "750e5088322737b2bb1ea0a1c93e9e7582d81f431cf5c32f9317d280391a3a11",
+      "ots": "ots/新邮购买现场.ots",
+      "ipfs_cid": "1e0dfd2f3732e500ecb507101a4133fea1509fcd73185c39a16c86d4beae5f79"
+    },
+    {
+      "path": "photos/蛇口邮局发售现场.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1394KB",
+      "sha256": "b0b5e93a66292928398e7670811f38abd9f0d85e83721f24d8e9e0c149a9e02c",
+      "ots": "ots/蛇口邮局发售现场.ots",
+      "ipfs_cid": "74c99df646bce87be22a8f3e3de588f5a1b425dd2dbda8f5ddc54d8fd18e1dcf"
+    },
+    {
+      "path": "photos/STP001制作背面.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1438197",
+      "sha256": "bc9472e6d79921763d76314e45320fbcf72bec3e2da69cf3304e8697b602402a",
+      "ots": "ots/STP001制作.ots"
+    },
+    {
+      "path": "photos/STP002制作正面.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2079449",
+      "sha256": "59ec0006ed3192e5f4432489be13fea7c44c0cd3d35be6fde17d6b63e22db75e",
+      "ots": "ots/STP002制作.ots"
+    },
+    {
+      "path": "photos/STP003制作背面.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1549092",
+      "sha256": "c8670dccba3760f9ce60803f9afa2d7ff9ae9d5e412b61e47aaa97e8a77ea7db",
+      "ots": "ots/STP003制作.ots"
+    },
+    {
+      "path": "photos/STP004制作背面.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1531958",
+      "sha256": "2461dd4e9c61c85883a206383df15f60112904c52b0ea3db53676c2a1b0b7498",
+      "ots": "ots/STP004制作.ots"
+    },
+    {
+      "path": "photos/STP005制作正面.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2025514",
+      "sha256": "d3f8e6b04acc259f15722174cceaf7e18835e03390653f2f4e62cd6e79e2b46f",
+      "ots": "ots/STP005制作.ots"
+    },
+    {
+      "path": "photos/STP001称重.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2020KB",
+      "sha256": "98b39402d3a4c61eba2252329dc796c6088cd8ac17c3bde9c5354ae4cebe97d8",
+      "ots": "ots/STP001称重.ots"
+    },
+    {
+      "path": "photos/STP002称重.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "1918194",
+      "sha256": "99aab60c5435c44d2632c7b9ca9796cf47422d47837d96bdd56d48ed67b62ace",
+      "ots": "ots/STP002称重.ots"
+    },
+    {
+      "path": "photos/STP003称重.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2006811",
+      "sha256": "b948f145838b333e972e6eea0399eb3d11138fd2b8be3b99b079896e99555723",
+      "ots": "ots/STP003称重.ots"
+    },
+    {
+      "path": "photos/STP004称重.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2073814",
+      "sha256": "85582138b4122a146aac19d5229f52f6dbeddd5eac89f4816ab33a596e21a9bb",
+      "ots": "ots/STP004称重.ots"
+    },
+    {
+      "path": "photos/STP005称重.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2173176",
+      "sha256": "298fddac35760c415540b7d090213d78277527bc1de9fff5eaf38fabc85f1910",
+      "ots": "ots/STP005称重.ots"
+    },
+    {
+      "path": "photos/成品合影.jpg",
+      "type": "image/jpeg",
+      "size_bytes": "2386938",
+      "sha256": "d5aef57dfd4d2c95d086228918d2682e6b23c882c28b351b25f01f61ad33f8ce",
+      "ots": "ots/成品合影.ots"
+    },
+    {
+      "path": "videos/深圳天气录屏.mp4",
+      "type": "video/mp4",
+      "size_bytes": 28851086,
+      "sha256": "6d15f1457a8e82eb9db95c5d14a05d5b242e611ebb962b071d086fd547c3474d",
+      "ots": "ots/深圳天气录屏.ots"
+    },
+    {
+      "path": "GPS_Logger_蛇口邮政支局.gpx",
+      "type": "application/gpx+xml",
+      "size_bytes": "27KB",
+      "sha256": "1b37254625e0d7c1008374624e372530d6c65cce5ba191a9dd16726261393fc1",
+      "ots": "ots/gpx_track.ots"
+    },
+    {
+      "path": "sensors/sensor_data.json",
+      "type": "application/json",
+      "size_bytes": 14900000,
+      "sha256": "9eef261810dcae466eef91b5f561e46bf9b4a066a23119cebe1e6ef4ab534928",
+      "ots": "ots/sensor_data.ots"
+    },
+    {
+      "path": "STP-001封落地背面_20260928_100445.jpg",
+      "type": "image/jpeg",
+      "size_bytes": 1843645,
+      "sha256": "e9e659c86be3b2380abbc0683c3f054cf739c3a17310fe62d474d999d0ee564e",
+      "ots": "fc8478dfef7b7d644e56160848a60280f7f5400b72a19b0aa40c12ee79cdbb97"
+    },
+    {
+      "path": "XA08...3144邮路截图_28-9-2026_121811_dey.11185.cn.jpeg",
+      "type": "image/jpeg",
+      "size_bytes":221659 ,
+      "sha256": "3d06a2b2929c0fdc1d4ed63a94e204c370889fb766fc22d5fa7db2a38ba0cd48",
+      "ots": "1020727ef4ae7dc8590c61980a0170fc2d76aadb86129fd9d03da81dcf523367"
+    }
+  ],
+  "provenance": {
+    "methodology": "所有原始素材在生成后立即计算SHA256哈希值，并通过OpenTimestamps协议锚定至比特币区块链，证明文件在特定时间点的存在性。所有文件以原始格式（不做任何后期处理）归档，确保哈希值可重复验证。",
+    "ots_verification": "使用 opentimestamps-client 验证：ots verify <manifest_深圳实寄_20260927_161905.json>.ots",
+    "sha256_verification": {
+      "windows": "certutil -hashfile <manifest_深圳实寄_20260927_161905.json> SHA256",
+      "macos_linux": "shasum -a 256 <manifest_深圳实寄_20260927_161905.json>"
+    }
+  },
+  "storage": {
+    "ipfs": {
+      "root_cid": "bafkreifaz7xrj6enujnmmeny7k24u5bfs6tmmpntol7md6yofm266sdju4",
+      "gateway_url": "https://white-tired-rat-661.mypinata.cloud/ipfs/bafkreifaz7xrj6enujnmmeny7k24u5bfs6tmmpntol7md6yofm266sdju4"
+    },
+    "github": {
+      "repository": "TBD",
+      "commit_hash": "TBD",
+      "release_tag": "v1.0"
+    }
+  },
+  "metadata": {
+    "created": "2026-09-27",
+    "last_updated": "2026-09-27",
+    "version": "1.0",
+    "checksum_algorithm": "SHA-256",
+    "timestamp_protocol": "OpenTimestamps",
+    "decentralized_storage": "IPFS",
+    "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+}
